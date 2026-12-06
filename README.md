@@ -8,7 +8,7 @@
 
 Build, sign and package Apple Wallet passes and pass bundles.
 
-[Documentation](https://raxos.dev/wallet/) | [Packagist](https://packagist.org/packages/raxos/wallet) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/wallet/) | [Packagist](https://packagist.org/packages/raxos/wallet) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - Typed pass models for generic passes, store cards, coupons, tickets and boarding passes.
 - Fields, barcodes, colors, locations, localization and semantic tags.
@@ -70,13 +70,13 @@ Create an `Identity` from your Apple pass signing certificate, private key, key 
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=wallet
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
